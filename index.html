@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Happy New Year 2027 — नव वर्ष की हार्दिक शुभकामनाएँ</title>
+  <title>Surender Pratap Singh की तरफ से Happy New Year 2027!</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
   <style>
@@ -178,7 +178,7 @@
     /* Toast */
     #toastBox {
       position: fixed;
-      bottom: 84px;
+      bottom: 24px;
       left: 50%;
       transform: translateX(-50%) translateY(24px);
       opacity: 0;
@@ -211,7 +211,7 @@
       </div>
 
       <p class="text-lg sm:text-xl font-bold text-amber-300 mb-1" id="curtainSenderText">
-        आपका दोस्त ने आपके लिए खास भेजा है!
+        Surender Pratap Singh ने आपके लिए खास भेजा है!
       </p>
       <p class="text-sm text-rose-100/90 mb-6">
         नए साल 2027 का यह जादुई तोहफ़ा खोलने के लिए नीचे गिफ्ट पर टच करें 👇
@@ -237,7 +237,7 @@
   </div>
 
   <!-- Main Content -->
-  <div class="relative z-10 min-h-screen flex flex-col items-center px-3 sm:px-6 pt-4 pb-28">
+  <div class="relative z-10 min-h-screen flex flex-col items-center px-3 sm:px-6 pt-4 pb-10">
     <!-- Top Floating Action Bar -->
     <header class="w-full max-w-2xl flex flex-wrap items-center justify-between gap-2 mb-4 glass-card rounded-2xl px-3 py-2.5">
       <div class="flex items-center gap-1.5">
@@ -285,47 +285,6 @@
       </div>
     </header>
 
-    <!-- Song Player & Custom MP3 Setter Bar -->
-    <section class="w-full max-w-2xl mb-4 glass-card rounded-2xl px-3.5 py-3">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div class="flex items-center gap-2.5 min-w-0">
-          <span class="flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-rose-500 text-[#1b0830] text-lg font-bold shrink-0">🎵</span>
-          <div class="min-w-0">
-            <p id="currentSongTitle" class="text-xs sm:text-sm font-extrabold text-amber-200 truncate">
-              Khushiyon Ki Mehfil (New Year 2027 Hindi Song)
-            </p>
-            <p id="currentSongSub" class="text-[11px] text-rose-100/75 truncate">
-              Bollywood Party Track • Tap Music On/Off to control
-            </p>
-          </div>
-        </div>
-
-        <div class="flex flex-wrap items-center gap-1.5">
-          <label
-            for="customSongInput"
-            class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/35 border border-emerald-400/40 text-emerald-100 text-[11px] sm:text-xs font-semibold transition cursor-pointer"
-          >
-            <span>📂</span>
-            <span>Apna MP3 Lagayein</span>
-          </label>
-          <input id="customSongInput" type="file" accept="audio/*" class="hidden" />
-          <button
-            id="songHelpToggleBtn"
-            type="button"
-            class="px-2.5 py-1.5 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-300/35 text-amber-200 text-[11px] sm:text-xs font-semibold transition cursor-pointer"
-          >
-            ❓ Kaise Set Karein
-          </button>
-        </div>
-      </div>
-
-      <div id="songHelpPanel" class="hidden mt-3 pt-3 border-t border-white/15 text-xs text-amber-50/90 space-y-1.5 leading-relaxed">
-        <p class="font-bold text-amber-300">🎶 Apna Pasandida Gana (jaise "Naye Saal Ka Pehla Jaam") Kaise Set Karein:</p>
-        <p><strong>1. Turant test karne ke liye:</strong> Upar <strong>"📂 Apna MP3 Lagayein"</strong> button par click karke apne phone/PC se koi bhi MP3 gana chun lein — turant chalne lagega.</p>
-        <p><strong>2. Sabko bhejne wale live link me permanent set karne ke liye:</strong> Jab aap is HTML file ko Netlify Drop ya GitHub Pages par upload karein, usi folder me apni MP3 file ka naam <code>song.mp3</code> rakh kar upload kar dein aur HTML me <code>&lt;audio id="bgSongAudio"&gt;</code> ka <code>src="song.mp3"</code> kar dein.</p>
-      </div>
-    </section>
-
     <!-- Main Festive Greeting Card -->
     <main class="w-full max-w-2xl space-y-5">
       <section class="glass-card rounded-3xl p-5 sm:p-7 text-center relative overflow-hidden">
@@ -341,7 +300,7 @@
         <!-- Sender Name Pill -->
         <div class="inline-block px-5 py-2 rounded-full bg-gradient-to-r from-amber-500/25 via-rose-500/25 to-purple-500/25 border border-amber-300/50 mb-3">
           <p class="text-base sm:text-lg font-extrabold text-amber-200 tracking-wide">
-            ✨ <span id="senderNameDisplay" class="text-white underline decoration-amber-400 underline-offset-4">आपका दोस्त</span> की तरफ से ✨
+            ✨ <span id="senderNameDisplay" class="text-white underline decoration-amber-400 underline-offset-4">Surender Pratap Singh</span> की तरफ से ✨
           </p>
         </div>
 
@@ -452,96 +411,11 @@
         </div>
       </section>
 
-      <!-- Create Your Own Name & Share Card -->
-      <section id="createCard" class="glass-card rounded-3xl p-5 sm:p-6 border-2 border-amber-400/50">
-        <div class="text-center mb-4">
-          <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 text-xs font-bold mb-2">
-            ✨ अपना खुद का Wishing Link बनाएँ ✨
-          </span>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-amber-300">
-            अपना नाम लिखें और दोस्तों को भेजें!
-          </h2>
-          <p class="text-xs sm:text-sm text-rose-100/80 mt-1">
-            नीचे अपना नाम लिखें, "नाम सेट करें" दबाएँ और सीधे WhatsApp पर शेयर करें।
-          </p>
-        </div>
-
-        <form id="nameForm" class="space-y-3">
-          <div class="flex flex-col sm:flex-row gap-2.5">
-            <input
-              id="nameInput"
-              type="text"
-              maxlength="40"
-              placeholder="👉 यहाँ अपना नाम लिखें (जैसे: राहुल शर्मा)"
-              class="flex-1 px-4 py-3.5 rounded-2xl bg-black/45 border-2 border-amber-300/50 text-white placeholder-amber-100/55 text-base font-semibold focus:outline-none focus:border-amber-300"
-            />
-            <button
-              type="submit"
-              class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-amber-400 via-orange-400 to-rose-500 hover:brightness-110 text-[#1b0830] font-black text-base shadow-lg transition cursor-pointer whitespace-nowrap"
-            >
-              ✨ नाम सेट करें
-            </button>
-          </div>
-        </form>
-
-        <!-- Generated Shareable Link Preview -->
-        <div class="mt-4 p-3 rounded-2xl bg-black/35 border border-white/15">
-          <div class="flex items-center justify-between gap-2 mb-1.5">
-            <span class="text-xs font-semibold text-amber-200">🔗 आपका पर्सनल लिंक:</span>
-            <span id="activeNameBadge" class="text-xs font-bold text-emerald-300">नाम: आपका दोस्त</span>
-          </div>
-          <p id="shareLinkPreview" class="text-xs text-white/75 break-all font-mono bg-black/35 rounded-xl px-3 py-2 select-all"></p>
-        </div>
-
-        <!-- Action Buttons: WhatsApp + Copy -->
-        <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <button
-            id="whatsappShareBtn"
-            type="button"
-            class="flex items-center justify-center gap-2 py-3.5 px-5 rounded-2xl bg-[#25D366] hover:bg-[#1ebe5d] text-[#072613] font-black text-base shadow-xl transition cursor-pointer"
-          >
-            <span class="text-xl">💬</span>
-            <span>WhatsApp पर शेयर करें</span>
-          </button>
-
-          <button
-            id="copyLinkBtn"
-            type="button"
-            class="flex items-center justify-center gap-2 py-3.5 px-5 rounded-2xl bg-amber-400/20 hover:bg-amber-400/30 border border-amber-300/50 text-amber-100 font-bold text-base transition cursor-pointer"
-          >
-            <span class="text-lg">📋</span>
-            <span>Link व मैसेज Copy करें</span>
-          </button>
-        </div>
-      </section>
+      <!-- Subtle Personal Footer Signature -->
+      <footer class="text-center pt-1 pb-2 text-xs text-amber-200/75">
+        ✨ स्नेह एवं शुभकामनाओं सहित — <strong class="text-amber-300">Surender Pratap Singh</strong> ✨
+      </footer>
     </main>
-
-    <!-- Sticky Bottom Quick WhatsApp Bar (Classic Viral Layout) -->
-    <div class="fixed bottom-0 inset-x-0 z-30 p-2.5 bg-[#0d051f]/90 backdrop-blur-md border-t border-amber-400/35">
-      <div class="max-w-2xl mx-auto flex items-center gap-2">
-        <input
-          id="quickNameInput"
-          type="text"
-          maxlength="40"
-          placeholder="अपना नाम लिखें..."
-          class="flex-1 min-w-0 px-3.5 py-2.5 rounded-xl bg-white/10 border border-amber-300/45 text-white placeholder-amber-100/60 text-sm font-semibold focus:outline-none focus:border-amber-300"
-        />
-        <button
-          id="quickGoBtn"
-          type="button"
-          class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-rose-500 text-[#1b0830] font-black text-sm whitespace-nowrap cursor-pointer hover:brightness-110 transition"
-        >
-          👉 Go
-        </button>
-        <button
-          id="stickyWaBtn"
-          type="button"
-          class="px-3.5 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-[#072613] font-black text-sm whitespace-nowrap cursor-pointer transition"
-        >
-          💬 Share
-        </button>
-      </div>
-    </div>
   </div>
 
   <!-- In-Page Toast Notification -->
@@ -558,14 +432,13 @@
         "May 2027 bring endless joy, good health,\nnew opportunities, and bright moments\nto you and your loved ones!\nWishing you a Very Happy New Year 2027! 🥂🌟"
       ];
 
+      const FIXED_SENDER_NAME = "Surender Pratap Singh";
+
       const state = {
-        senderName: "आपका दोस्त",
+        senderName: FIXED_SENDER_NAME,
         wishIndex: 0,
         theme: "royal",
         musicPlaying: false,
-        audioMode: "song", // "song" | "custom"
-        customSongUrl: null,
-        customSongName: "",
         surpriseOpened: false
       };
 
@@ -574,29 +447,15 @@
       const curtainSenderText = document.getElementById("curtainSenderText");
       const openSurpriseBtn = document.getElementById("openSurpriseBtn");
       const senderNameDisplay = document.getElementById("senderNameDisplay");
-      const activeNameBadge = document.getElementById("activeNameBadge");
-      const shareLinkPreview = document.getElementById("shareLinkPreview");
       const shayariText = document.getElementById("shayariText");
       const wishCounter = document.getElementById("wishCounter");
       const prevWishBtn = document.getElementById("prevWishBtn");
       const nextWishBtn = document.getElementById("nextWishBtn");
-      const nameForm = document.getElementById("nameForm");
-      const nameInput = document.getElementById("nameInput");
-      const quickNameInput = document.getElementById("quickNameInput");
-      const quickGoBtn = document.getElementById("quickGoBtn");
-      const whatsappShareBtn = document.getElementById("whatsappShareBtn");
-      const stickyWaBtn = document.getElementById("stickyWaBtn");
-      const copyLinkBtn = document.getElementById("copyLinkBtn");
       const replaySurpriseBtn = document.getElementById("replaySurpriseBtn");
       const bgSongAudio = document.getElementById("bgSongAudio");
       const musicToggleBtn = document.getElementById("musicToggleBtn");
       const musicIcon = document.getElementById("musicIcon");
       const musicLabel = document.getElementById("musicLabel");
-      const currentSongTitle = document.getElementById("currentSongTitle");
-      const currentSongSub = document.getElementById("currentSongSub");
-      const customSongInput = document.getElementById("customSongInput");
-      const songHelpToggleBtn = document.getElementById("songHelpToggleBtn");
-      const songHelpPanel = document.getElementById("songHelpPanel");
       const fireworkBtn = document.getElementById("fireworkBtn");
       const themeBtns = document.querySelectorAll(".theme-btn");
       const toastBox = document.getElementById("toastBox");
@@ -619,73 +478,12 @@
         }, 2600);
       }
 
-      // Read URL params (?name=...&w=...&t=...) or hash (#name=...)
       function loadFromUrl() {
-        try {
-          const params = new URLSearchParams(window.location.search);
-          let n = params.get("name");
-          let w = params.get("w");
-          let t = params.get("t");
-
-          if (!n && window.location.hash && window.location.hash.includes("name=")) {
-            const hashParams = new URLSearchParams(window.location.hash.slice(1));
-            n = hashParams.get("name");
-            if (!w) w = hashParams.get("w");
-            if (!t) t = hashParams.get("t");
-          }
-
-          if (n && n.trim()) {
-            state.senderName = n.trim().slice(0, 40);
-          } else {
-            const saved = localStorage.getItem("hny2027_sender");
-            if (saved && saved.trim()) state.senderName = saved.trim().slice(0, 40);
-          }
-
-          if (w !== null) {
-            const idx = parseInt(w, 10);
-            if (!isNaN(idx) && idx >= 0 && idx < WISHES.length) state.wishIndex = idx;
-          }
-
-          if (t && ["royal", "crimson", "neon"].includes(t)) {
-            state.theme = t;
-          }
-        } catch (e) {
-          // Ignore storage/URL restrictions in sandboxed environments
-        }
-      }
-
-      function buildShareUrl() {
-        let base = "https://your-newyear-2027-wish.app/";
-        try {
-          if (window.location.protocol === "http:" || window.location.protocol === "https:") {
-            base = window.location.origin + window.location.pathname;
-          }
-        } catch (e) {}
-        const qp = new URLSearchParams();
-        qp.set("name", state.senderName);
-        if (state.wishIndex > 0) qp.set("w", String(state.wishIndex));
-        if (state.theme !== "royal") qp.set("t", state.theme);
-        return base + "?" + qp.toString();
-      }
-
-      function buildShareMessage() {
-        const url = buildShareUrl();
-        return `✨ *${state.senderName}* ने आपके लिए *नया साल 2027* का एक खास जादुई सरप्राइज भेजा है! 🎁🎆\n👇 अभी इस लिंक को टच करके देखें 👇\n${url}`;
+        state.senderName = FIXED_SENDER_NAME;
       }
 
       function syncUrlSafely() {
-        try {
-          if (window.location.protocol === "http:" || window.location.protocol === "https:") {
-            const qp = new URLSearchParams();
-            qp.set("name", state.senderName);
-            if (state.wishIndex > 0) qp.set("w", String(state.wishIndex));
-            if (state.theme !== "royal") qp.set("t", state.theme);
-            window.history.replaceState(null, "", "?" + qp.toString());
-          }
-        } catch (e) {}
-        try {
-          localStorage.setItem("hny2027_sender", state.senderName);
-        } catch (e) {}
+        // Sender name is permanently fixed to Surender Pratap Singh
       }
 
       function applyTheme(themeName) {
@@ -707,27 +505,14 @@
       }
 
       function updateUI() {
-        senderNameDisplay.textContent = state.senderName;
-        curtainSenderText.textContent = `${state.senderName} ने आपके लिए खास भेजा है!`;
-        activeNameBadge.textContent = `नाम: ${state.senderName}`;
+        senderNameDisplay.textContent = FIXED_SENDER_NAME;
+        curtainSenderText.textContent = `${FIXED_SENDER_NAME} ने आपके लिए खास भेजा है!`;
         shayariText.textContent = WISHES[state.wishIndex];
         wishCounter.textContent = `${state.wishIndex + 1} / ${WISHES.length}`;
-        shareLinkPreview.textContent = buildShareUrl();
-        document.title = `${state.senderName} की तरफ से Happy New Year 2027!`;
-      }
-
-      function updateSongInfoUI() {
-        if (state.audioMode === "custom" && state.customSongName) {
-          currentSongTitle.textContent = state.customSongName;
-          currentSongSub.textContent = "Aapka Custom MP3 Song • Playing in Loop";
-        } else {
-          currentSongTitle.textContent = "Khushiyon Ki Mehfil (New Year 2027 Hindi Song)";
-          currentSongSub.textContent = "Happy New Year Song • Tap Music On/Off to control";
-        }
+        document.title = `${FIXED_SENDER_NAME} की तरफ से Happy New Year 2027!`;
       }
 
       function startMusic() {
-        updateSongInfoUI();
         try {
           bgSongAudio.volume = 0.9;
           const playPromise = bgSongAudio.play();
@@ -869,59 +654,7 @@
         cdSecs.textContent = String(secs).padStart(2, "0");
       }
 
-      // Name update handler
-      function applyNewSenderName(rawName) {
-        const cleaned = rawName.trim().slice(0, 40);
-        if (!cleaned) {
-          showToast("कृपया पहले अपना नाम लिखें! ✍️");
-          nameInput.focus();
-          return;
-        }
-        state.senderName = cleaned;
-        nameInput.value = cleaned;
-        quickNameInput.value = cleaned;
-        syncUrlSafely();
-        updateUI();
-        triggerConfettiBurst();
-        spawnFirework(canvas.width * 0.5, canvas.height * 0.28);
-        window.scrollTo({ top: 0, behavior: "smooth" });
-        showToast(`🎉 "${cleaned}" नाम सेट हो गया! अब शेयर करें!`);
-      }
 
-      // Copy helper with fallback
-      function copyTextToClipboard(text) {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(
-            () => showToast("📋 लिंक और मैसेज कॉपी हो गया!"),
-            () => fallbackCopy(text)
-          );
-        } else {
-          fallbackCopy(text);
-        }
-      }
-
-      function fallbackCopy(text) {
-        const ta = document.createElement("textarea");
-        ta.value = text;
-        ta.style.position = "fixed";
-        ta.style.opacity = "0";
-        document.body.appendChild(ta);
-        ta.select();
-        try {
-          document.execCommand("copy");
-          showToast("📋 लिंक और मैसेज कॉपी हो गया!");
-        } catch (e) {
-          showToast("ऊपर दिए गए लिंक को सेलेक्ट करके कॉपी करें");
-        }
-        document.body.removeChild(ta);
-      }
-
-      function shareOnWhatsApp() {
-        const msg = buildShareMessage();
-        const waUrl = "https://wa.me/?text=" + encodeURIComponent(msg);
-        window.open(waUrl, "_blank", "noopener,noreferrer");
-        showToast("💬 WhatsApp शेयर खुल रहा है...");
-      }
 
       // Event Listeners
       openSurpriseBtn.addEventListener("click", () => {
@@ -950,25 +683,6 @@
         }
       });
 
-      customSongInput.addEventListener("change", (e) => {
-        const file = e.target.files && e.target.files[0];
-        if (!file) return;
-        if (state.customSongUrl) {
-          try { URL.revokeObjectURL(state.customSongUrl); } catch (err) {}
-        }
-        state.customSongUrl = URL.createObjectURL(file);
-        state.customSongName = file.name.replace(/\.[^/.]+$/, "");
-        state.audioMode = "custom";
-        bgSongAudio.src = state.customSongUrl;
-        bgSongAudio.currentTime = 0;
-        startMusic();
-        showToast(`🎶 "${state.customSongName}" set ho gaya!`);
-      });
-
-      songHelpToggleBtn.addEventListener("click", () => {
-        songHelpPanel.classList.toggle("hidden");
-      });
-
       fireworkBtn.addEventListener("click", () => {
         spawnFirework(canvas.width * (0.2 + Math.random() * 0.6), canvas.height * (0.18 + Math.random() * 0.35));
         spawnFirework(canvas.width * (0.2 + Math.random() * 0.6), canvas.height * (0.18 + Math.random() * 0.35));
@@ -994,33 +708,7 @@
         updateUI();
       });
 
-      nameForm.addEventListener("submit", (e) => {
-        e.preventDefault();
-        applyNewSenderName(nameInput.value);
-      });
 
-      quickGoBtn.addEventListener("click", () => {
-        applyNewSenderName(quickNameInput.value);
-      });
-
-      quickNameInput.addEventListener("keydown", (e) => {
-        if (e.key === "Enter") {
-          e.preventDefault();
-          applyNewSenderName(quickNameInput.value);
-        }
-      });
-
-      whatsappShareBtn.addEventListener("click", shareOnWhatsApp);
-      stickyWaBtn.addEventListener("click", () => {
-        if (quickNameInput.value.trim() && quickNameInput.value.trim() !== state.senderName) {
-          applyNewSenderName(quickNameInput.value);
-        }
-        shareOnWhatsApp();
-      });
-
-      copyLinkBtn.addEventListener("click", () => {
-        copyTextToClipboard(buildShareMessage());
-      });
 
       // Init
       loadFromUrl();
